@@ -1,0 +1,47 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.vscode/
+
+.env
+.env.*
+*.key
+*.pem
+
+venv/
+.venv/
+env/
+
+.cache/
+huggingface/
+transformers/
+models/
+
+*.bin
+*.safetensors
+*.pt
+*.pth
+*.ckpt
+
+*.tmp
+*.temp
+*.log
+
+.DS_Store
+Thumbs.db
+
+# Project data and generated outputs
+data/
+outputs/
+slurm_logs/
+
+# Temporary/current job tracking files
+current_nb11_api_jupyter_job.txt
+current_nb11_jupyter_job.txt
+
+# Slurm runtime outputs
+slurm-*.out
+slurm-*.err
+
+# Local model/download cache
+cache/
